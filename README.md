@@ -31,4 +31,4 @@ I'm someone who balances being outgoing and introverted. I enjoy meeting new peo
 
 
 ## Connect With Me
-- GitHub: [https://github.com/rbevns](https://rbevns.github.io/))
+- GitHub: [https://github.com/rbevns](https://rbevns.github.io/)
