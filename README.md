@@ -1,1 +1,33 @@
+## Hey There! My name is Rob Evans, Welcome To my Portfolio
+<img width="300" alt="IMG_7512" src="https://github.com/user-attachments/assets/b0b38f77-e8fb-416f-81bc-d698ff87f3d7" />
 
+
+## About Me
+
+I'm someone who balances being outgoing and introverted. I enjoy meeting new people, having meaningful conversations, and spending quiet time alone. I'm curious, open-minded, and always willing to learn new things. I may overthink sometimes, but I see things from different perspectives. I also enjoy music, technology, and exploring new interests. I believe growth takes time, and I'm always striving to become a better version of myself.
+
+
+## Education
+- College: National University Clark
+- Senior High School: National University Clark
+- Junior High School: Madapdap Resettlement High School
+- Elementary: Concepcion Elementary School 
+
+
+## I Love
+- PC Building & Customization
+- Gaming & Game Development (Roblox, Unity)
+- Computer Hardware & Technology
+- Automotive & Motorsport
+- Aviation & Aircraft
+- Music & Entertainment
+
+
+## Projects
+- Lab Task 1: 
+- Lab Task 2:
+- Lab Task 3:
+
+
+## Connect With Me
+- GitHub: 
