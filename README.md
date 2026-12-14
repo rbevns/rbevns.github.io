@@ -31,4 +31,4 @@ I'm someone who balances being outgoing and introverted. I enjoy meeting new peo
 
 
 ## Connect With Me
-- GitHub: [Rob Evans Buenafe Amio](https://github.com/rbevns)
+- GitHub: [https://github.com/rbevns](https://rbevns.github.io/))
