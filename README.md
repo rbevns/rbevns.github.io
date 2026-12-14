@@ -24,7 +24,7 @@ I'm someone who balances being outgoing and introverted. I enjoy meeting new peo
 
 
 ## Projects
-- Lab Task 1: SOURCE CODE/TwoDim.java
+- Lab Task 1: 
 - Lab Task 2:
 - Lab Task 3:
 
