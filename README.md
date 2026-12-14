@@ -24,10 +24,10 @@ I'm someone who balances being outgoing and introverted. I enjoy meeting new peo
 
 
 ## Projects
-- Lab Task 1:[TwoDim.java](https://github.com/rbevns/rbevns.github.io/blob/main/SOURCE%20CODE/TwoDim.java)
-- Lab Task 2:[ThreeDim.java](https://github.com/rbevns/rbevns.github.io/blob/main/SOURCE%20CODE/ThreeDim.java)
-- Lab Task 3:[GradeComputation.java](https://github.com/rbevns/rbevns.github.io/blob/main/SOURCE%20CODE/GradeComputation.java)
+- Lab Task 1: [TwoDim.java](https://github.com/rbevns/rbevns.github.io/blob/main/SOURCE%20CODE/TwoDim.java)
+- Lab Task 2: [ThreeDim.java](https://github.com/rbevns/rbevns.github.io/blob/main/SOURCE%20CODE/ThreeDim.java)
+- Lab Task 3: [GradeComputation.java](https://github.com/rbevns/rbevns.github.io/blob/main/SOURCE%20CODE/GradeComputation.java)
 
 
 ## Connect With Me
-- GitHub: 
+- GitHub: [Rob Evans Buenafe Amio](https://github.com/rbevns)
